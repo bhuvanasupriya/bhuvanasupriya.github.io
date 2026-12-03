@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bhuvana Supriya Thalari — B.Tech student, aspiring data analyst and technology enthusiast.">
+  <title>Bhuvana Supriya Thalari | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #141c30;
+      --text: #edf2ff;
+      --muted: #a4b1ca;
+      --accent: #7cdbb5;
+      --border: #293650;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(11, 16, 32, 0.95);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo { font-size: 1.2rem; font-weight: bold; }
+    .logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    section { padding: 78px 0; }
+
+    .hero {
+      min-height: 76vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 4.8rem);
+      line-height: 1.12;
+      margin: 18px 0;
+      letter-spacing: -2px;
+    }
+
+    h1 span { color: var(--accent); }
+
+    .hero p, .section-intro {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: bold;
+      border: 1px solid var(--accent);
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #081510;
+    }
+
+    .btn.secondary { color: var(--accent); }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin-bottom: 12px;
+    }
+
+    .section-title span { color: var(--accent); }
+
+    .section-intro { margin-bottom: 30px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 25px;
+    }
+
+    .card h3 { margin-bottom: 12px; }
+
+    .card p, .card li { color: var(--muted); }
+
+    .card ul { padding-left: 20px; }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .tag {
+      background: #1d2b40;
+      color: var(--accent);
+      border: 1px solid #30465b;
+      border-radius: 20px;
+      padding: 6px 13px;
+      font-size: 0.88rem;
+    }
+
+    .project { border-top: 3px solid var(--accent); }
+
+    .project-label {
+      color: var(--accent);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 25px;
+    }
+
+    .contact-links a {
+      color: var(--accent);
+      border-bottom: 1px solid var(--accent);
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 16px 0; }
+      .nav-links { gap: 12px; }
+      section { padding: 58px 0; }
+      .hero { min-height: auto; padding: 90px 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">Bhuvana<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div>
+        <div class="eyebrow">B.Tech Student · Aspiring Data Analyst</div>
+        <h1>Hello, I'm<br><span>Bhuvana Supriya</span></h1>
+        <p>
+          A hardworking and curious student passionate about solving problems,
+          exploring technology, and turning ideas into meaningful solutions.
+          I am interested in data science and data analytics, and excited to
+          learn, collaborate, and grow through hands-on experiences.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">Explore My Project</a>
+          <a class="btn secondary" href="#contact">Connect With Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="eyebrow">A little about me</div>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-intro">
+          I am currently pursuing a Bachelor of Technology (B.Tech).
+          I enjoy approaching challenges with curiosity, learning new
+          skills, and working with others to develop practical ideas.
+          My goal is to keep improving my technical knowledge and apply
+          it to projects that can make a positive difference.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <h3>How I Work</h3>
+            <p>
+              I bring problem-solving, clear communication, and a
+              hardworking attitude to my work. I am adaptable, open
+              to feedback, and motivated to learn from challenges.
+            </p>
+          </article>
+          <article class="card">
+            <h3>What Interests Me</h3>
+            <p>
+              I am especially interested in data science and data
+              analytics, where I can strengthen my skills, explore
+              new tools, and learn how data can help solve problems.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="eyebrow">What I'm learning</div>
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <p class="section-intro">
+          My current technical foundation and the personal strengths
+          I bring to a team.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <h3>Technical Skills</h3>
+            <div class="tags">
+              <span class="tag">C</span>
+              <span class="tag">Python (Basic)</span>
+              <span class="tag">SQL</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Personal Strengths</h3>
+            <div class="tags">
+              <span class="tag">Problem-solving</span>
+              <span class="tag">Communication</span>
+              <span class="tag">Hardworking</span>
+              <span class="tag">Adaptability</span>
+              <span class="tag">Teamwork</span>
+              <span class="tag">Working under pressure</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="eyebrow">Ideas into action</div>
+        <h2 class="section-title">Featured <span>Project</span></h2>
+        <p class="section-intro">
+          A concept focused on making public street lighting more
+          energy-efficient, sustainable, and easier to maintain.
+        </p>
+        <article class="card project">
+          <div class="project-label">Project concept</div>
+          <h3>Smart Street Light System</h3>
+          <p>
+            A smart street lighting concept that combines solar energy,
+            sensors, and regular maintenance monitoring to reduce
+            unnecessary electricity use and improve street light
+            reliability.
+          </p>
+          <br>
+          <h3>Key Features</h3>
+          <ul>
+            <li>Solar panels to provide renewable energy for street lights.</li>
+            <li>Sensors to help reduce unnecessary electricity consumption.</li>
+            <li>Monthly status updates to identify damaged street lights
+                and support timely maintenance.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Sustainability</span>
+            <span class="tag">Smart Technology</span>
+            <span class="tag">Energy Efficiency</span>
+            <span class="tag">IoT Concept</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="hackathons">
+      <div class="container">
+        <div class="eyebrow">My next challenge</div>
+        <h2 class="section-title">Hackathon <span>Journey</span></h2>
+        <div class="card">
+          <h3>Ready to Learn, Build, and Collaborate</h3>
+          <p>
+            This will be my first hackathon. I look forward to
+            collaborating with new people, exploring ideas, improving
+            my technical skills, and contributing to solutions for
+            real-world challenges.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="eyebrow">Let's connect</div>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <p class="section-intro">
+          I am always open to connecting with fellow students,
+          collaborators, and people who are passionate about
+          technology and learning.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:bhuvanasupriya78@gmail.com">Email Me</a>
+          <a href="https://www.linkedin.com/in/bhuvana-supriya-thalari/"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/bhuvanasupriya"
+             target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Bhuvana Supriya Thalari ·
+      Learning, building, and growing.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>
